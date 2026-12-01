@@ -129,7 +129,7 @@ jobs:
           push-to-registry: true
       # A plain keyless signature too, for `cosign verify` and admission controllers that check
       # signatures rather than attestations. The image digest does not change.
-      - uses: sigstore/cosign-installer@v4.1.2
+      - uses: sigstore/cosign-installer@v4.1.4
       - name: Sign the image (cosign keyless)
         env:
           REF: ghcr.io/soqlab/${{ matrix.name }}@${{ steps.push.outputs.digest }}
